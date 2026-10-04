@@ -1,0 +1,26 @@
+Jean Hirata Jundiaí - SP | (11) 96833-6634 | jean_pones@hotmail.com
+
+À Equipe de Recrutamento da Incognia
+
+Ref: Candidatura à vaga de Senior/Staff Data Engineer
+
+Prezados membros da equipe de recrutamento,
+
+Apresento minha candidatura à oportunidade de Senior/Staff Data Engineer na Incognia, motivado pela indicação do meu ex-colega de trabalho na ClearSale, Eduardo Gerolamo. Acompanho o forte DNA de inovação e tecnologia de ponta da Incognia e acredito que minha bagagem de mais de dez anos construindo arquiteturas de dados escaláveis pode somar muito ao time.
+
+Atualmente na Serasa, atuo como Engenheiro de Dados liderando migrações críticas de nuvem de Azure para AWS e orquestrando pipelines complexos no Databricks. Ao longo da minha carreira, com passagens pela ClearSale e Hospital Sírio-Libanês, especializei-me no ecossistema das principais nuvens do mercado (AWS e Azure), desenvolvendo soluções ponta a ponta com Python, PySpark e SQL.
+
+Um dos projetos de maior relevância em minha trajetória foi desenvolvido no Hospital Sírio-Libanês, onde desenhei e implementei uma infraestrutura moderna em nuvem AWS usando EC2/Docker, Airflow, S3 e Redshift. Em colaboração com os times de negócios, integramos uma camada automatizada de validação e qualidade de dados que permitiu ao departamento financeiro identificar e auditar cerca de R$ 500 milhões em glosas retroativas que estavam perdidas.
+
+Minhas principais qualificações incluem:
+
+    Desenvolvimento de Pipelines: Construção de fluxos de dados resilientes utilizando Python, PySpark, Databricks e SparkSQL.
+    Modern Data Stack & Cloud: Sólida experiência prática com AWS S3, Redshift, Azure Data Factory e Synapse Analytics.
+    Governança & Qualidade: Criação de esteiras automatizadas de integridade de dados e integração com ferramentas de visualização (MS Power BI, Qlik Sense, AWS QuickSight).
+
+Busco sempre atuar na intersecção entre a excelência de engenharia técnica e a real geração de valor de negócio. Estou à disposição para uma entrevista, oportunidade na qual poderei detalhar como minhas experiências com arquiteturas de dados robustas podem contribuir para os desafios da Incognia.
+
+Agradeço desde já pela atenção e oportunidade.
+
+Att,
+Jean Hirata
